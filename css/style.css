@@ -5,7 +5,7 @@
   --surface-solid: #ffffff;
   --text: #111111;
   --link: #004499;
-  --border: #cccccc;
+  --border: #666666;
 }
 
 * {
@@ -172,7 +172,7 @@ address {
     --surface-solid: #242424;
     --text: #f0f0f0;
     --link: #7ab8ff;
-    --border: #555555;
+    --border: #999999;
   }
 }
 
