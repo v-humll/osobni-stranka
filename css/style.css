@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --bg: #f5f5f5;
   --surface: rgba(255, 255, 255, 0.85);
   --surface-solid: #ffffff;
@@ -166,7 +167,12 @@ address {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #181818;
+    --surface: rgba(36, 36, 36, 0.85);
+    --surface-solid: #242424;
+    --text: #f0f0f0;
+    --link: #7ab8ff;
+    --border: #555555;
   }
 }
 
