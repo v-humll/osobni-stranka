@@ -1,6 +1,8 @@
 ﻿# Osobni stranka Vojtech Huml
 
-Jednoducha osobni webova stranka vytvorena v HTML a CSS
+Jednoducha osobni webova stranka vytvorena v HTML a CSS se zamerenim na pristupnost WCAG 2.2 AA a media rules
+
+Nasazena verze https://v-humll.github.io/osobni-stranka/
 
 ## Media rules
 
